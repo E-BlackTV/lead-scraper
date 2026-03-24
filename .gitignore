@@ -1,0 +1,48 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Logs / runtime files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Scraper outputs
+leads_*.csv
+*_incomplete.csv
+
+# Browser automation artifacts
+playwright-report/
+test-results/
+
+# IDE
+.idea/
+.vscode/
